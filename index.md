@@ -53,7 +53,7 @@ Before coming to Copenhagen, I was an engineering intern at Logitech at the AI d
 
     Jacob Curran-Sebastian, Christian Morgenstern, Jonas Juul, Mark P. Khurana, **Neil Scheidwasser**, Nicolas Banholzer, Alexandros Katsiferis, Frederik T. Møller, Danish COVID-19 Genome Consortium, Pikka Jokelainen, Jannik Fonager, Anders Hviid, Morten Rasmussen, Marc Stegger, Sune Lehmann, Tyra G. Krause, Laust H. Mortensen, David A. Duchêne, Neil M. Ferguson, Samir Bhatt
 
-    *Accepted at Nature Communications*
+    *Nature Communications*
 
 6. Large-scale genomic surveillance reveals immunosuppression drives mutation dynamics in persistent SARS-CoV-2 infections
 
@@ -85,7 +85,7 @@ Before coming to Copenhagen, I was an engineering intern at Logitech at the AI d
 
     **Neil Scheidwasser\***, Ayush Nag\*, Matthew J. Penn, Anthony Jakob, Frederik M. Andersen, Mark P. Khurana, Landung Setiawan, David A. Duchêne, Samir Bhatt
 
-    *Journal of Open Science Software*
+    *Journal of Open Source Software*
 
 3. Exploring the potential and limitations of deep learning and explainable AI for longitudinal life course analysis
 
