@@ -6,18 +6,18 @@ layout: default
 
 <img class="profile-picture" src="photo.jpg">
 
-I am a postdoctoral researcher at the [Section of Health Data Science and AI](https://publichealth.ku.dk/about-the-department/section-for-health-data-science-and-ai/) at the University of Copenhagen. I am also affiliated as a guest researcher at [Statistics Denmark](https://www.dst.dk/da/), the [DTU National Food Institute](https://www.food.dtu.dk/english) and the [Department of Infectious Disease Epidemiology](https://www.imperial.ac.uk/school-public-health/infectious-disease-epidemiology/) at Imperial College London.
+I am a postdoctoral researcher at the [Section of Health Data Science and AI](https://publichealth.ku.dk/about-the-department/section-for-health-data-science-and-ai/) at the University of Copenhagen. I am also affiliated as a guest researcher at [Statistics Denmark](https://www.dst.dk/da/), the [Department of Infectious Disease Epidemiology](https://www.imperial.ac.uk/school-public-health/infectious-disease-epidemiology/) at Imperial College London, and the [DTU National Food Institute](https://www.food.dtu.dk/english).
 
 My work lies at the intersection of data science and public health. My research interests involve tackling (hard) biological/healthcare problems with machine learning as well as developing robust, reproducible, and open software.
 
-Before coming to Copenhagen, I was an engineering intern at Logitech at the AI department and I got my MSc at EPFL (Computational Neurociences).
+Before coming to Copenhagen, I was an engineering intern at Logitech at the AI department and I got my MSc at EPFL (Computational Neurosciences).
 
 ## Selected Projects (see all publications on [Google Scholar](https://scholar.google.com/citations?hl=en&user=PQ95Jd8AAAAJ))
 
+* [VecME](https://github.com/sbhattlab/VecME): a library for massively parallel phylogenetic tree search using minimum evolution
 * [phylo2vec](https://github.com/sbhattlab/phylo2vec): a library for manipulating phylogenetic trees using an efficient vector representation.
 * [NEWS-Light](https://github.com/MLGlobalHealth/Early_Warning_Scores): a simplified physiological feature set to monitor acutely ill patients in emergency healthcare settings.
 * [dlc4ecoli](https://github.com/Neclow/dlc4ecoli): using deep learning-based track technologies to monitor *E. coli* infection in broiler chickens.
-* [phylaudio](https://github.com/Neclow/phylaudio): examining language evolution through the lens of large speech models.
 
 ## Publications
 
